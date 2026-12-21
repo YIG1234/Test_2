@@ -5,7 +5,7 @@ import rateLimit from "express-rate-limit";
 import Groq from "groq-sdk";
 
 const app = express();
-const port = Number(process.env.PORT || 80);
+const port = Number(process.env.PORT || 3000);
 const apiKey = process.env.GROQ_API_KEY;
 const groq = apiKey ? new Groq({ apiKey }) : null;
 
