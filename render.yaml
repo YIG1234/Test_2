@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: yig-ai-v4-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
