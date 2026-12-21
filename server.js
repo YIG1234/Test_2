@@ -60,4 +60,6 @@ app.post("/api/chat", async (req, res) => {
 });
 
 app.get("/", (_req, res) => res.send("Y.I.G AI V4 backend is running."));
-app.listen(port, () => console.log(`Y.I.G AI backend listening on port ${port}`));
+app.listen(port, "0.0.0.0", () => {
+  console.log(`Y.I.G AI backend listening on port ${port}`);
+});
